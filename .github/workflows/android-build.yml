@@ -66,7 +66,6 @@ jobs:
   build-debug:
     name: Build debug APK
     runs-on: ubuntu-24.04
-    needs: verify
 
     steps:
       - name: Checkout code
